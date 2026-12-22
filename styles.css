@@ -106,3 +106,13 @@ footer .brand { color: #fff; }
   .journey-grid { grid-template-columns: 1fr; }
   .interest-card { padding: 22px; }
 }
+
+.profile-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+  filter: saturate(.92) contrast(1.04);
+}
