@@ -113,6 +113,39 @@ footer .brand { color: #fff; }
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 22%;
+  object-position: center 28%;
   filter: saturate(.92) contrast(1.04);
+}
+
+/* Keep the profile photo fitted inside the frame at every screen size. */
+.hero-visual .portrait {
+  width: min(340px, calc(100% - 24px));
+  height: auto;
+  aspect-ratio: 4 / 5;
+  max-height: 420px;
+}
+
+@media (max-width: 760px) {
+  .hero-visual .portrait {
+    width: min(310px, calc(100% - 48px));
+  }
+  .profile-photo {
+    object-position: center 25%;
+  }
+}
+
+@media (max-width: 520px) {
+  .hero-visual {
+    height: 360px;
+  }
+  .hero-visual .portrait {
+    top: 8px;
+    width: min(270px, calc(100vw - 64px));
+  }
+  .profile-photo {
+    object-position: center 28%;
+  }
+  .status {
+    bottom: 8px;
+  }
 }
